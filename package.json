@@ -1,0 +1,37 @@
+{
+  "name": "invisible-characters",
+  "version": "0.1.0",
+  "description": "List, detect, reveal and remove invisible Unicode characters",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "types": "./src/index.d.ts",
+  "bin": {
+    "invisible-characters": "bin/cli.js"
+  },
+  "files": [
+    "src",
+    "bin"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "sideEffects": false,
+  "keywords": [
+    "unicode",
+    "invisible",
+    "zero-width",
+    "whitespace",
+    "blank",
+    "bidi",
+    "sanitize"
+  ],
+  "license": "MIT"
+}
